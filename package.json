@@ -30,6 +30,7 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "image-size": "^2.0.2",
+    "sharp": "^0.34.5",
     "vite": "^8.0.12"
   }
 }

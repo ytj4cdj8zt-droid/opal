@@ -3,10 +3,10 @@ import { motion } from 'framer-motion'
 
 // 分区四视频列表
 const videoList = [
-  { id: 1, title: '精彩瞬间 01', src: '/videos/0719b08dc84480b6e6ffbb75822654a7.mp4', poster: '/video-poster.png' },
-  { id: 2, title: '精彩瞬间 02', src: '/videos/5271e478401a136c524a13a9e0fd4361.mp4', poster: '/video-poster.png' },
-  { id: 3, title: '精彩瞬间 03', src: '/videos/67861722c6ad341774996bb8684a5929.mp4', poster: '/video-poster.png' },
-  { id: 4, title: '精彩瞬间 04', src: '/videos/a0d18850763ae2d8fe506f0767246651.mp4', poster: '/video-poster.png' },
+  { id: 1, title: '精彩瞬间 01', src: '/videos/0719b08dc84480b6e6ffbb75822654a7.mp4', poster: '/video-poster.webp' },
+  { id: 2, title: '精彩瞬间 02', src: '/videos/5271e478401a136c524a13a9e0fd4361.mp4', poster: '/video-poster.webp' },
+  { id: 3, title: '精彩瞬间 03', src: '/videos/67861722c6ad341774996bb8684a5929.mp4', poster: '/video-poster.webp' },
+  { id: 4, title: '精彩瞬间 04', src: '/videos/a0d18850763ae2d8fe506f0767246651.mp4', poster: '/video-poster.webp' },
 ]
 
 // 专长/链接列表 — 右侧展示区
@@ -75,7 +75,7 @@ function VideoShowcase() {
                   <>
                     {/* 占位封面 */}
                     {video.poster ? (
-                      <img src={video.poster} alt={video.title} className="absolute inset-0 w-full h-full object-cover" />
+                      <img src={video.poster} alt={video.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" decoding="async" />
                     ) : (
                       <div className="flex flex-col items-center gap-3 text-white/20">
                         <svg className="w-12 h-12" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
@@ -140,9 +140,11 @@ function VideoShowcase() {
           {/* 圆形图片展示框 */}
           <div className="w-12 md:w-16 h-12 md:h-16 rounded-full overflow-hidden shrink-0 border border-white/10">
             <img
-              src="/event-icon.jpg"
+              src="/event-icon.webp"
               alt="人文男足"
               className="w-full h-full object-cover"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 

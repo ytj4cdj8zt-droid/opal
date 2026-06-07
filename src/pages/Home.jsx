@@ -98,9 +98,11 @@ function Home() {
             }}
           >
             <img
-              src="/team-huddle.jpg"
+              src="/team-huddle.webp"
               alt="人文男足团队合影"
               className="w-full h-full object-cover"
+              loading="lazy"
+              decoding="async"
             />
 
             {/* 加深遮罩层 — 确保白色文字可读 */}

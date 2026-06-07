@@ -39,7 +39,7 @@ function Header() {
           className="flex items-center gap-3"
         >
           <div className="w-10 h-10 md:w-12 md:h-12 rounded-full border-2 border-white/30 flex items-center justify-center overflow-hidden hover:border-primary transition-colors">
-            <img src="/logo.jpg" alt="Logo" className="w-full h-full object-cover" />
+            <img src="/logo.webp" alt="Logo" className="w-full h-full object-cover" fetchpriority="high" />
           </div>
         </Link>
 

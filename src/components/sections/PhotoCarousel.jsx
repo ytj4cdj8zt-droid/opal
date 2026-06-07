@@ -2,16 +2,16 @@ import { useState, useEffect, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const photoList = [
-  '/photos/photos2/Group%201.jpg',
-  '/photos/photos2/Group%202.jpg',
-  '/photos/photos2/Group%203.jpg',
-  '/photos/photos2/Group%204.jpg',
-  '/photos/photos2/Group%205.jpg',
-  '/photos/photos2/Group%206.jpg',
-  '/photos/photos2/Group%207.jpg',
-  '/photos/photos2/Group%208.jpg',
-  '/photos/photos2/Group%209.jpg',
-  '/photos/photos2/Group%2010.jpg',
+  '/photos/photos2/Group%201.webp',
+  '/photos/photos2/Group%202.webp',
+  '/photos/photos2/Group%203.webp',
+  '/photos/photos2/Group%204.webp',
+  '/photos/photos2/Group%205.webp',
+  '/photos/photos2/Group%206.webp',
+  '/photos/photos2/Group%207.webp',
+  '/photos/photos2/Group%208.webp',
+  '/photos/photos2/Group%209.webp',
+  '/photos/photos2/Group%2010.webp',
 ]
 
 const slideVariants = {
@@ -100,6 +100,8 @@ function PhotoCarousel() {
                 src={photoList[index]}
                 alt={`photo-${index + 1}`}
                 className="max-w-full max-h-full object-contain"
+                loading="lazy"
+                decoding="async"
               />
             </motion.div>
           </AnimatePresence>
