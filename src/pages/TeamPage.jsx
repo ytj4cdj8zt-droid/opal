@@ -44,6 +44,7 @@ function TeamPage() {
 
 const navItems = [
   { to: '/', label: '首页' },
+  { to: '/about', label: '关于' },
   { to: '/team', label: '队员' },
   { to: '/training', label: '训练' },
   { to: '/matches', label: '比赛' },

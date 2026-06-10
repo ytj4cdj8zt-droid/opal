@@ -13,6 +13,9 @@ function Footer() {
           </span>
         </div>
         <div className="flex items-center gap-6">
+          <Link to="/about" className="text-white/40 hover:text-primary text-sm tracking-[0.15em] transition-colors">
+            关于
+          </Link>
           <Link to="/team" className="text-white/40 hover:text-primary text-sm tracking-[0.15em] transition-colors">
             队员
           </Link>
